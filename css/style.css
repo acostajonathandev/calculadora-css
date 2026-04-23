@@ -1,0 +1,44 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #eee;
+}
+
+.calc {
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    gap: 8px;
+}
+
+
+.pantalla {
+    grid-column: span 4;
+    height: 60px;
+    font-size: 20px;
+    text-align: right;
+    padding: 10px;
+}
+
+button {
+    height: 60px;
+    font-size: 18px;
+    border: 1px solid #aaa;
+    background: white;
+}
+
+.op {
+    background: orange;
+    color: white;
+}
+
+.igual {
+    grid-row: span 2;
+    background: orange;
+    color: white;
+}
+
+.cero {
+    grid-column: span 2;
+}
